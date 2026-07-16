@@ -1,0 +1,23 @@
+{
+  "name": "dhobi-app",
+  "version": "1.0.0",
+  "description": "Smart laundry billing calculator PWA for shirt and pant cost calculations with mobile optimizations.",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx http-server -p 8080",
+    "dev": "npx http-server -p 8080"
+  },
+  "keywords": [
+    "laundry",
+    "billing",
+    "calculator",
+    "dhobi",
+    "pwa"
+  ],
+  "author": "mokshith1222",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
